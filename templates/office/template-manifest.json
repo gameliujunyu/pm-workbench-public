@@ -3,7 +3,7 @@
   "date": "2026-11-28",
   "status": "released; final human acceptance pending",
   "example_product": "企业内部工单管理平台",
-  "office_files": 12,
+  "office_files": 14,
   "template_types": 6,
   "templates": [
     {
@@ -128,32 +128,62 @@
     },
     {
       "name": "产品建设方案",
-      "version": "v0.1",
-      "scenario": "产品建设方案说明及方案评审",
-      "specification": "powerpoint-product-proposal-template-spec.md",
-      "specification_relative": "powerpoint-product-proposal-template-spec.md",
-      "specification_source": "powerpoint-product-proposal-template-spec.md",
-      "specification_sha256": "8231d39f884e90782f70d6d5cc43866f1a1bf548765e06d4b5914f7f6677bc91",
+      "version": "v0.2",
+      "scenario": "建设项目实施方案的 Word 主模板，含文件控制、可更新目录及十五章实施说明",
+      "specification": "word-product-proposal-template-spec.md",
+      "specification_relative": "word-product-proposal-template-spec.md",
+      "specification_source": "word-product-proposal-template-spec.md",
+      "specification_sha256": "0379b953f840ce41228bdc0e46ea1215ff7683861a533c8df72d73f85902872f",
       "blank": {
-        "path": "powerpoint/产品建设方案_空白模板_v0.1.pptx",
-        "relative_path": "powerpoint/产品建设方案_空白模板_v0.1.pptx",
-        "sha256": "8b10f0b60ba526c893bfe7018bd0ee647232f00aac09e69cfeb780d9e2f516a4",
-        "bytes": 48169
+        "path": "word/产品建设方案_空白模板_v0.2.docx",
+        "relative_path": "word/产品建设方案_空白模板_v0.2.docx",
+        "sha256": "4aa9710af2072e4d01db028a27adc848ff9a33771d19b95ce43551afa38e7b17",
+        "bytes": 41770
       },
       "example": {
-        "path": "examples/产品建设方案_示例_v0.1.pptx",
-        "relative_path": "examples/产品建设方案_示例_v0.1.pptx",
-        "sha256": "2ef5cc7e1978f740d79d3bb97cf99c52549189a08f7c0968858c5d54ef5fb03a",
-        "bytes": 48918
+        "path": "examples/产品建设方案_示例_v0.2.docx",
+        "relative_path": "examples/产品建设方案_示例_v0.2.docx",
+        "sha256": "8c69d09b13c82a680db53c2f02f8ba13e2b5f4d0d102211b213bf5fc67f4589b",
+        "bytes": 42515
       },
       "verification": {
         "exists_and_reread": "pass",
         "package_crc_xml_relationships": "pass",
         "blank_example_structure": "pass",
-        "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
-        "file_render_visual": "pass",
+        "editable_objects": "pass: native text and tables",
+        "file_render_visual": "pass: 8 pages each with LibreOffice and CJK fonts",
         "native_office": "not verified",
         "formula_actual_calculation": "not applicable"
+      },
+      "presentation": {
+        "name": "产品建设方案汇报版",
+        "version": "v0.1",
+        "scenario": "产品建设方案说明及方案评审",
+        "specification": "powerpoint-product-proposal-template-spec.md",
+        "specification_relative": "powerpoint-product-proposal-template-spec.md",
+        "specification_source": "powerpoint-product-proposal-template-spec.md",
+        "specification_sha256": "8231d39f884e90782f70d6d5cc43866f1a1bf548765e06d4b5914f7f6677bc91",
+        "blank": {
+          "path": "powerpoint/产品建设方案_空白模板_v0.1.pptx",
+          "relative_path": "powerpoint/产品建设方案_空白模板_v0.1.pptx",
+          "sha256": "8b10f0b60ba526c893bfe7018bd0ee647232f00aac09e69cfeb780d9e2f516a4",
+          "bytes": 48169
+        },
+        "example": {
+          "path": "examples/产品建设方案_示例_v0.1.pptx",
+          "relative_path": "examples/产品建设方案_示例_v0.1.pptx",
+          "sha256": "2ef5cc7e1978f740d79d3bb97cf99c52549189a08f7c0968858c5d54ef5fb03a",
+          "bytes": 48918
+        },
+        "verification": {
+          "exists_and_reread": "pass",
+          "package_crc_xml_relationships": "pass",
+          "blank_example_structure": "pass",
+          "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
+          "file_render_visual": "pass",
+          "native_office": "not verified",
+          "formula_actual_calculation": "not applicable"
+        }
       }
     },
     {

@@ -1,10 +1,10 @@
 # 公共办公模板（V0.1.6）
 
-Word PRD 和需求评审记录表版本 v0.2，其他模板版本 v0.1。
+Word PRD、需求评审记录表和产品建设方案 Word 版为 v0.2，其他模板为 v0.1。
 
 ## 1 文件入口
 
-本资料包包含六类模板，每类一份空白可复用文件和一份完整填写示例，共12份正式交付的Office文件。示例产品统一为虚构的“企业内部工单管理平台”，人物、需求、周期、工作量和金额均为虚构测试内容，不代表真实需求或审批。
+本资料包包含六类模板，每类提供空白模板和填写示例。产品建设方案另有 PPTX 汇报版，共 14 份 Office 文件。示例产品统一为虚构的“企业内部工单管理平台”，人物、需求、周期、工作量和金额均为虚构测试内容，不代表真实需求或审批。
 
 | 类型 | 空白模板 | 填写示例 | 对应规格 |
 |---|---|---|---|
@@ -12,7 +12,7 @@ Word PRD 和需求评审记录表版本 v0.2，其他模板版本 v0.1。
 | 需求评审记录表 | [DOCX](word/需求评审记录表_空白模板_v0.2.docx) | [DOCX](examples/需求评审记录表_示例_v0.2.docx) | [规格](word-review-minutes-template-spec.md) |
 | 产品功能清单 | [XLSX](excel/产品功能清单_空白模板_v0.1.xlsx) | [XLSX](examples/产品功能清单_示例_v0.1.xlsx) | [规格](excel-feature-list-template-spec.md) |
 | 建设工作量及成本估算 | [XLSX](excel/建设工作量及成本估算_空白模板_v0.1.xlsx) | [XLSX](examples/建设工作量及成本估算_示例_v0.1.xlsx) | [规格](excel-effort-cost-template-spec.md) |
-| 产品建设方案 | [PPTX](powerpoint/产品建设方案_空白模板_v0.1.pptx) | [PPTX](examples/产品建设方案_示例_v0.1.pptx) | [规格](powerpoint-product-proposal-template-spec.md) |
+| 产品建设方案 | [DOCX](word/产品建设方案_空白模板_v0.2.docx) · [PPTX 汇报版](powerpoint/产品建设方案_空白模板_v0.1.pptx) | [DOCX](examples/产品建设方案_示例_v0.2.docx) · [PPTX 汇报示例](examples/产品建设方案_示例_v0.1.pptx) | [Word 规格](word-product-proposal-template-spec.md) · [PowerPoint 规格](powerpoint-product-proposal-template-spec.md) |
 | 产品阶段汇报 | [PPTX](powerpoint/产品阶段汇报_空白模板_v0.1.pptx) | [PPTX](examples/产品阶段汇报_示例_v0.1.pptx) | [规格](powerpoint-stage-report-template-spec.md) |
 
 详细文件身份、摘要、适用场景、规格及验证状态见 [template-manifest.json](template-manifest.json)。九维检查和限制见持久化归档中的原始质量审查报告；验证材料和制作过程文件不随公共模板发布。
@@ -40,6 +40,10 @@ Word PRD 和需求评审记录表版本 v0.2，其他模板版本 v0.1。
 单表填写项目与会议信息、评审对象、检查点、问答、结论、修改意见及签字。产品、开发、测试角色分别勾选检查点。需要整改时，把问答议题关联到修改意见，填写责任人和审核人。审定版本、会议结论和签字按实际确认结果填写。
 
 空白模板的检查点和结论均未勾选。填写示例使用虚构工单和示例角色，会议结论与签字留空。
+
+### 产品建设方案
+
+Word 版用于详细实施方案，包含封面、文件控制信息、修订记录、目录及 15 章正文，覆盖项目背景、建设内容、组织与进度、管理与质量、测试、培训、验收及开发和测试管理规范。项目相关的人员、计划、验收依据和版本按实际情况填写。修改后在 Word 中更新目录，并核对页码。PowerPoint 版用于汇报。
 
 ## 4 Excel使用说明
 
@@ -73,7 +77,7 @@ Word PRD 和需求评审记录表版本 v0.2，其他模板版本 v0.1。
 
 ## 6 已验证范围与遗留限制
 
-Word PRD 和需求评审记录表 v0.2 均已保存回读、检查包完整性并逐页渲染。其他模板的既有检查范围包括办公文件包、PPT 分页、Excel 公式结果和打印布局。
+Word PRD、需求评审记录表和产品建设方案 Word 版 v0.2 均已保存回读、检查包完整性并逐页渲染。其他模板的既有检查范围包括办公文件包、PPT 分页、Excel 公式结果和打印布局。
 
 Excel原生应用对核心估算公式有实际输入变化及返回证据；本轮原生PDF未形成文件，未将其记为成功。最终文件缓存来自artifact-tool实际计算，并做独立数值核对。Word和PPT未重跑已知不可靠的原生另存/导出，原生完整兼容仍未验证。替代引擎渲染成功不等于原生Office已验收。
 
