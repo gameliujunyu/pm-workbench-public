@@ -8,30 +8,30 @@
   "templates": [
     {
       "name": "产品需求文档",
-      "version": "v0.1",
-      "scenario": "正式PRD办公副本及独立需求说明；正式任务仍遵守既有PRD业务标准和审批",
+      "version": "v0.2",
+      "scenario": "正式 PRD 办公交付副本及独立需求说明，支持多个页面或视图共用规则",
       "specification": "word-prd-template-spec.md",
       "specification_relative": "word-prd-template-spec.md",
       "specification_source": "word-prd-template-spec.md",
-      "specification_sha256": "628be06bdfb1ca68549a6763f51534c92de5871798c61a42b7a27ab398bce2cd",
+      "specification_sha256": "2db381c51e4f5b59d58a570ae1a413fb142e6b9f34a1ac7efd2541b51d0001fd",
       "blank": {
-        "path": "word/产品需求文档_空白模板_v0.1.docx",
-        "relative_path": "word/产品需求文档_空白模板_v0.1.docx",
-        "sha256": "3561821b37940b965923e30c723a7b9910ad12217b960717d91f098c0243f3fb",
-        "bytes": 40418
+        "path": "word/产品需求文档_空白模板_v0.2.docx",
+        "relative_path": "word/产品需求文档_空白模板_v0.2.docx",
+        "sha256": "b2276865bb51aaa8ed634c2c1583277a99b0600cf48f7f10877b6113042f8e31",
+        "bytes": 40803
       },
       "example": {
-        "path": "examples/产品需求文档_示例_v0.1.docx",
-        "relative_path": "examples/产品需求文档_示例_v0.1.docx",
-        "sha256": "518773b2b740e48c2fb0822482895924852b0a7a283f2f962420c1beff906181",
-        "bytes": 41424
+        "path": "examples/产品需求文档_示例_v0.2.docx",
+        "relative_path": "examples/产品需求文档_示例_v0.2.docx",
+        "sha256": "ac443fd306dd121a26e58b802873bfbea3cacb0ef2c94e3e5aac74c60e67dcb5",
+        "bytes": 41546
       },
       "verification": {
         "exists_and_reread": "pass",
         "package_crc_xml_relationships": "pass",
         "blank_example_structure": "pass",
         "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
-        "file_render_visual": "pass",
+        "file_render_visual": "pass: 6 pages each with LibreOffice and CJK fonts",
         "native_office": "not verified",
         "formula_actual_calculation": "not applicable"
       }
@@ -83,8 +83,8 @@
       "example": {
         "path": "examples/产品功能清单_示例_v0.1.xlsx",
         "relative_path": "examples/产品功能清单_示例_v0.1.xlsx",
-        "sha256": "3acbc313d99a282c0d68051088af87417ba516dbcfe1842219fc80683832572a",
-        "bytes": 10624
+        "sha256": "8d1941ef39fa95324390805073920e120aa03bb1b3f86e8fe38fe294a70e5529",
+        "bytes": 10629
       },
       "verification": {
         "exists_and_reread": "pass",
