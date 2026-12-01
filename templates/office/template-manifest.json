@@ -3,8 +3,8 @@
   "date": "2026-11-28",
   "status": "released; final human acceptance pending",
   "example_product": "企业内部工单管理平台",
-  "office_files": 14,
-  "template_types": 6,
+  "office_files": 16,
+  "template_types": 7,
   "templates": [
     {
       "name": "产品需求文档",
@@ -212,6 +212,36 @@
         "blank_example_structure": "pass",
         "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
         "file_render_visual": "pass",
+        "native_office": "not verified",
+        "formula_actual_calculation": "not applicable"
+      }
+    },
+    {
+      "name": "产品介绍 PPT",
+      "version": "v0.1",
+      "scenario": "产品介绍、客户交流和场景演示",
+      "specification": "powerpoint-product-overview-template-spec.md",
+      "specification_relative": "powerpoint-product-overview-template-spec.md",
+      "specification_source": "powerpoint-product-overview-template-spec.md",
+      "specification_sha256": "1db1f681ca4ef95f9f6f93298ddd7ab25e85fe792a5282408c097c5f4e5eaa15",
+      "blank": {
+        "path": "powerpoint/产品介绍PPT_空白模板_v0.1.pptx",
+        "relative_path": "powerpoint/产品介绍PPT_空白模板_v0.1.pptx",
+        "bytes": 58455,
+        "sha256": "b197da3c91996b41281867a0f3ba48950a8e8e09861d3585c1e01dceeae795b2"
+      },
+      "example": {
+        "path": "examples/产品介绍PPT_示例_v0.1.pptx",
+        "relative_path": "examples/产品介绍PPT_示例_v0.1.pptx",
+        "bytes": 59556,
+        "sha256": "21c0825d637604ac5115d7d225cab68a7cda263e690b65c226319ae59edf0619"
+      },
+      "verification": {
+        "exists_and_reread": "pass",
+        "package_crc_xml_relationships": "pass",
+        "blank_example_structure": "pass",
+        "editable_objects": "pass: native placeholders, shapes and notes",
+        "file_render_visual": "pass: 10 slides each with LibreOffice and CJK fonts",
         "native_office": "not verified",
         "formula_actual_calculation": "not applicable"
       }
