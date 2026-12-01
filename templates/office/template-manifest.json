@@ -1,0 +1,203 @@
+{
+  "stage": "AG-05.7.4B",
+  "date": "2026-11-28",
+  "status": "released; final human acceptance pending",
+  "example_product": "企业内部工单管理平台",
+  "office_files": 12,
+  "template_types": 6,
+  "templates": [
+    {
+      "name": "产品需求文档",
+      "version": "v0.1",
+      "scenario": "正式PRD办公副本及独立需求说明；正式任务仍遵守既有PRD业务标准和审批",
+      "specification": "word-prd-template-spec.md",
+      "specification_relative": "word-prd-template-spec.md",
+      "specification_source": "word-prd-template-spec.md",
+      "specification_sha256": "628be06bdfb1ca68549a6763f51534c92de5871798c61a42b7a27ab398bce2cd",
+      "blank": {
+        "path": "word/产品需求文档_空白模板_v0.1.docx",
+        "relative_path": "word/产品需求文档_空白模板_v0.1.docx",
+        "sha256": "3561821b37940b965923e30c723a7b9910ad12217b960717d91f098c0243f3fb",
+        "bytes": 40418
+      },
+      "example": {
+        "path": "examples/产品需求文档_示例_v0.1.docx",
+        "relative_path": "examples/产品需求文档_示例_v0.1.docx",
+        "sha256": "518773b2b740e48c2fb0822482895924852b0a7a283f2f962420c1beff906181",
+        "bytes": 41424
+      },
+      "verification": {
+        "exists_and_reread": "pass",
+        "package_crc_xml_relationships": "pass",
+        "blank_example_structure": "pass",
+        "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
+        "file_render_visual": "pass",
+        "native_office": "not verified",
+        "formula_actual_calculation": "not applicable"
+      }
+    },
+    {
+      "name": "需求评审纪要",
+      "version": "v0.1",
+      "scenario": "记录讨论、决定、待决事项、行动项及真实人工结论",
+      "specification": "word-review-minutes-template-spec.md",
+      "specification_relative": "word-review-minutes-template-spec.md",
+      "specification_source": "word-review-minutes-template-spec.md",
+      "specification_sha256": "a3707651dc304d3172e2266b98f5c6c76775f9220fb44911289cbdc60c4a2d1b",
+      "blank": {
+        "path": "word/需求评审纪要_空白模板_v0.1.docx",
+        "relative_path": "word/需求评审纪要_空白模板_v0.1.docx",
+        "sha256": "1272805314845cedd56aba7578041afc93c85aaffdb677dadf08b616459fdf78",
+        "bytes": 39429
+      },
+      "example": {
+        "path": "examples/需求评审纪要_示例_v0.1.docx",
+        "relative_path": "examples/需求评审纪要_示例_v0.1.docx",
+        "sha256": "e9ac5836234d7fbb7b715c098b182caf5213d0b70c5c0873f5a6d8eadd50c9dc",
+        "bytes": 39867
+      },
+      "verification": {
+        "exists_and_reread": "pass",
+        "package_crc_xml_relationships": "pass",
+        "blank_example_structure": "pass",
+        "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
+        "file_render_visual": "pass",
+        "native_office": "not verified",
+        "formula_actual_calculation": "not applicable"
+      }
+    },
+    {
+      "name": "产品功能清单",
+      "version": "v0.1",
+      "scenario": "功能范围盘点、版本规划及跟踪",
+      "specification": "excel-feature-list-template-spec.md",
+      "specification_relative": "excel-feature-list-template-spec.md",
+      "specification_source": "excel-feature-list-template-spec.md",
+      "specification_sha256": "d7a7117f42497391e5eff591246297446d831db8b4a657e2f1bd420039c6ac58",
+      "blank": {
+        "path": "excel/产品功能清单_空白模板_v0.1.xlsx",
+        "relative_path": "excel/产品功能清单_空白模板_v0.1.xlsx",
+        "sha256": "ad82aed73d7bf32087c8ad2acdbc895d5af274c60fd98ecb810f14c492740e0b",
+        "bytes": 7737
+      },
+      "example": {
+        "path": "examples/产品功能清单_示例_v0.1.xlsx",
+        "relative_path": "examples/产品功能清单_示例_v0.1.xlsx",
+        "sha256": "3acbc313d99a282c0d68051088af87417ba516dbcfe1842219fc80683832572a",
+        "bytes": 10624
+      },
+      "verification": {
+        "exists_and_reread": "pass",
+        "package_crc_xml_relationships": "pass",
+        "blank_example_structure": "pass",
+        "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
+        "file_render_visual": "pass",
+        "native_office": "partial: core Excel calculation logged; final native save/PDF not established",
+        "formula_actual_calculation": "pass: COUNTA result cached and re-read"
+      }
+    },
+    {
+      "name": "建设工作量及成本估算",
+      "version": "v0.1",
+      "scenario": "工作量和单币种成本估算；未知费用不得视为零",
+      "specification": "excel-effort-cost-template-spec.md",
+      "specification_relative": "excel-effort-cost-template-spec.md",
+      "specification_source": "excel-effort-cost-template-spec.md",
+      "specification_sha256": "f7cf0ee39621b369099c302ad7d3579c4846d7b3721c6ede831b386eb739e110",
+      "blank": {
+        "path": "excel/建设工作量及成本估算_空白模板_v0.1.xlsx",
+        "relative_path": "excel/建设工作量及成本估算_空白模板_v0.1.xlsx",
+        "sha256": "01aef04b05a4a45bcfd4b47664d66b6f2770b81eed268c859c512b19777b1e76",
+        "bytes": 17669
+      },
+      "example": {
+        "path": "examples/建设工作量及成本估算_示例_v0.1.xlsx",
+        "relative_path": "examples/建设工作量及成本估算_示例_v0.1.xlsx",
+        "sha256": "bc8b072571b92f3944f7f7073294fa642d43729c362347366ba9e96b7d899074",
+        "bytes": 18157
+      },
+      "verification": {
+        "exists_and_reread": "pass",
+        "package_crc_xml_relationships": "pass",
+        "blank_example_structure": "pass",
+        "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
+        "file_render_visual": "pass",
+        "native_office": "partial: core Excel calculation logged; final native save/PDF not established",
+        "formula_actual_calculation": "pass: final file engine, 14 estimation cases"
+      }
+    },
+    {
+      "name": "产品建设方案",
+      "version": "v0.1",
+      "scenario": "产品建设方案说明及方案评审",
+      "specification": "powerpoint-product-proposal-template-spec.md",
+      "specification_relative": "powerpoint-product-proposal-template-spec.md",
+      "specification_source": "powerpoint-product-proposal-template-spec.md",
+      "specification_sha256": "8231d39f884e90782f70d6d5cc43866f1a1bf548765e06d4b5914f7f6677bc91",
+      "blank": {
+        "path": "powerpoint/产品建设方案_空白模板_v0.1.pptx",
+        "relative_path": "powerpoint/产品建设方案_空白模板_v0.1.pptx",
+        "sha256": "8b10f0b60ba526c893bfe7018bd0ee647232f00aac09e69cfeb780d9e2f516a4",
+        "bytes": 48169
+      },
+      "example": {
+        "path": "examples/产品建设方案_示例_v0.1.pptx",
+        "relative_path": "examples/产品建设方案_示例_v0.1.pptx",
+        "sha256": "2ef5cc7e1978f740d79d3bb97cf99c52549189a08f7c0968858c5d54ef5fb03a",
+        "bytes": 48918
+      },
+      "verification": {
+        "exists_and_reread": "pass",
+        "package_crc_xml_relationships": "pass",
+        "blank_example_structure": "pass",
+        "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
+        "file_render_visual": "pass",
+        "native_office": "not verified",
+        "formula_actual_calculation": "not applicable"
+      }
+    },
+    {
+      "name": "产品阶段汇报",
+      "version": "v0.1",
+      "scenario": "计划实际差异、成果进度、风险及阶段汇报",
+      "specification": "powerpoint-stage-report-template-spec.md",
+      "specification_relative": "powerpoint-stage-report-template-spec.md",
+      "specification_source": "powerpoint-stage-report-template-spec.md",
+      "specification_sha256": "6826f560e87581505ad3c8259051110ece45520899e4e0dded7a9f4b412e1b96",
+      "blank": {
+        "path": "powerpoint/产品阶段汇报_空白模板_v0.1.pptx",
+        "relative_path": "powerpoint/产品阶段汇报_空白模板_v0.1.pptx",
+        "sha256": "6a90c8e4f95c755668f378a7b35606bd716b065510385d2ab153761b8fd8f444",
+        "bytes": 44804
+      },
+      "example": {
+        "path": "examples/产品阶段汇报_示例_v0.1.pptx",
+        "relative_path": "examples/产品阶段汇报_示例_v0.1.pptx",
+        "sha256": "fafa4979a45f8a9ff06b3e33f14483d7100ab65b6a72002f76c59524ac375df6",
+        "bytes": 45491
+      },
+      "verification": {
+        "exists_and_reread": "pass",
+        "package_crc_xml_relationships": "pass",
+        "blank_example_structure": "pass",
+        "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
+        "file_render_visual": "pass",
+        "native_office": "not verified",
+        "formula_actual_calculation": "not applicable"
+      }
+    }
+  ],
+  "quality_review": "../../standards/office/office-quality-review.md",
+  "usage": "README.md",
+  "checksum_file": "template-manifest.json (per-file sha256)",
+  "public_repository_modified": true,
+  "next_stage_started": false,
+  "limits": [
+    "原生Word/PPT兼容及保存导出未验证",
+    "最终Excel原生PDF未生成，打印证据使用LibreOffice",
+    "Word目录需在实际使用后更新域",
+    "Antigravity端到端未执行",
+    "估算预留10条明细，扩容需同步公式/表/校验/打印区"
+  ],
+  "release_version": "0.1.6"
+}

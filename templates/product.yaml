@@ -1,0 +1,11 @@
+schema_version: "1.0"
+product_id: "<product-id>"
+product_name: "<产品名称>"
+environment: "test" # test | production
+
+figma:
+  enabled: false
+  file_key: ""
+  file_url: ""
+  file_name: ""
+  write_policy: "bound_only" # bound_only | confirm_each_write | disabled

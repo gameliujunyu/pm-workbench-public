@@ -1,0 +1,66 @@
+filters:
+  and:
+    - file.inFolder("02-领域知识") || file.inFolder("03-通用业务模型") || file.inFolder("04-产品设计知识") || file.inFolder("05-产品管理方法") || file.inFolder("06-AI产研知识") || file.inFolder("07-案例与复盘")
+views:
+  - type: table
+    name: 全部知识
+    filters:
+      and:
+        - file.inFolder("02-领域知识") || file.inFolder("03-通用业务模型") || file.inFolder("04-产品设计知识") || file.inFolder("05-产品管理方法") || file.inFolder("06-AI产研知识") || file.inFolder("07-案例与复盘")
+    order:
+      - file.name
+      - knowledge_type
+      - domain
+      - status
+      - version
+      - updated_at
+    sort:
+      - property: updated_at
+        direction: DESC
+  - type: table
+    name: 待整理
+    filters:
+      and:
+        - status == "草稿"
+    order:
+      - file.name
+      - knowledge_type
+      - domain
+      - status
+      - updated_at
+  - type: table
+    name: 待核实
+    filters:
+      and:
+        - status == "待核实"
+    order:
+      - file.name
+      - knowledge_type
+      - domain
+      - status
+      - updated_at
+  - type: table
+    name: 待更新
+    filters:
+      and:
+        - status == "待更新"
+    order:
+      - file.name
+      - knowledge_type
+      - domain
+      - status
+      - updated_at
+  - type: table
+    name: 最近更新
+    filters:
+      and:
+        - status != "已废弃"
+    order:
+      - file.name
+      - knowledge_type
+      - domain
+      - status
+      - updated_at
+    sort:
+      - property: updated_at
+        direction: DESC

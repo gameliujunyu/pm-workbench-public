@@ -1,0 +1,12 @@
+{
+  "name": "pm-workbench",
+  "displayName": "PM Workbench · AI 产品经理工作台",
+  "version": "0.2.0",
+  "description": "AI 产品经理个人工作台：封装产研流程、需求分析、Figma/HTML 原型、一致性审查、ToB 设计规范、测试场景、知识管理、AI 产品实验与评测、云端计算边界、专业 Agent 角色配置与 L1/L2 智能产研调度。",
+  "suggestedPrompts": [
+    "按产品流程开始：分析一个新需求",
+    "对当前 PRD 与 Figma 原型做双向一致性审查",
+    "基于用户故事生成结构化测试场景",
+    "为涉及 AI 能力的需求制定可选实验方案"
+  ]
+}

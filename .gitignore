@@ -1,0 +1,32 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Credentials & Secrets
+.env
+.env.*
+*.pem
+*.key
+auth.json
+*credentials*
+*secret*
+
+# Runtime Caches & Temp Files
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.log
+*.tmp
+*.bak
+.tmp/
+
+# Runtime Product Task Artifacts (must live in user product workspaces, not here)
+/tasks/
+/modules/
+
+# Per-installation configuration
+/config/knowledge-local.json

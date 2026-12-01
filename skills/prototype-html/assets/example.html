@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>内部工单登记 · 虚构原型</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f7fa; color: #283345; font: 16px/1.5 system-ui, sans-serif; }
+  main { position: relative; display: grid; grid-template-columns: minmax(0, 4fr) minmax(200px, 1fr); min-height: 100vh; }
+  section, aside { padding: clamp(20px, 4vw, 48px); }
+  aside { background: #fffbeb; border-inline-start: 1px solid #eadbc5; }
+  h1, h2 { margin-top: 0; }
+  form, article { background: white; border: 1px solid #dfe5ef; border-radius: 10px; padding: 18px; }
+  form { display: grid; gap: 16px; }
+  label { display: grid; gap: 5px; }
+  input, select, button { font: inherit; padding: 8px 12px; border: 1px solid #aab5c8; border-radius: 6px; }
+  button { width: fit-content; background: #165dff; color: white; cursor: pointer; }
+  article { margin-block: 14px; }
+  p { margin-block: 4px; }
+  svg { position: absolute; width: 100%; height: 100%; inset: 0; pointer-events: none; }
+  path { fill: none; stroke: #8aabd9; stroke-width: 2; }
+  [data-highlight] { outline: 2px solid #165dff; outline-offset: 2px; }
+  path.active { stroke: #165dff; stroke-width: 3; }
+  @media (max-width: 740px) {
+    main { display: block; }
+    svg { display: none; }
+    aside { border-inline-start: 0; border-block-start: 1px solid #eadbc5; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <section aria-labelledby="title">
+    <h1 id="title">登记内部工单</h1>
+    <p>使用虚构数据试填，提交后显示模拟状态。</p>
+    <form>
+      <label id="summary">工单标题 <input name="title" maxlength="60" required></label>
+      <label>类别
+        <select name="category"><option>账号问题</option><option>设备问题</option><option>其他</option></select>
+      </label>
+      <button id="submit" type="submit">提交工单</button>
+      <output aria-live="polite"></output>
+    </form>
+  </section>
+  <aside aria-labelledby="notes">
+    <h2 id="notes">交互说明</h2>
+    <article id="summary-note" tabindex="0"><strong>1. 工单标题</strong><p>必填，最多 60 字。</p></article>
+    <article id="submit-note" tabindex="0"><strong>2. 提交工单</strong><p>校验通过后显示「待受理」。</p></article>
+  </aside>
+  <svg aria-hidden="true"></svg>
+</main>
+<script>
+  const form = document.querySelector('form');
+  const svg = document.querySelector('svg');
+  const links = ['summary', 'submit'].map(id => {
+    const from = document.getElementById(id);
+    const to = document.getElementById(id + '-note');
+    const line = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    svg.append(line);
+    const highlight = enabled => {
+      from.toggleAttribute('data-highlight', enabled);
+      to.toggleAttribute('data-highlight', enabled);
+      line.classList.toggle('active', enabled);
+    };
+    for (const element of [from, to]) {
+      element.addEventListener('pointerenter', () => highlight(true));
+      element.addEventListener('pointerleave', () => highlight(false));
+      element.addEventListener('focusin', () => highlight(true));
+      element.addEventListener('focusout', () => highlight(false));
+    }
+    return { from, to, line };
+  });
+  function drawLinks() {
+    const origin = svg.getBoundingClientRect();
+    for (const { from, to, line } of links) {
+      const start = from.getBoundingClientRect();
+      const end = to.getBoundingClientRect();
+      const x1 = start.right - origin.left;
+      const y1 = start.top + start.height / 2 - origin.top;
+      const x2 = end.left - origin.left;
+      const y2 = end.top + end.height / 2 - origin.top;
+      const middle = (x1 + x2) / 2;
+      line.setAttribute('d', `M ${x1} ${y1} C ${middle} ${y1}, ${middle} ${y2}, ${x2} ${y2}`);
+    }
+  }
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const title = new FormData(form).get('title').trim();
+    form.querySelector('output').textContent = title ? `已登记「${title}」，状态为待受理。` : '请输入工单标题。';
+  });
+  new ResizeObserver(drawLinks).observe(document.querySelector('main'));
+  drawLinks();
+</script>
+</body>
+</html>

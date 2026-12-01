@@ -1,0 +1,45 @@
+{
+  "stage": "AG-05.8.3",
+  "version": "draft-0.1",
+  "templates": [
+    {
+      "type": "领域知识",
+      "template": "templates/domain-knowledge.md",
+      "sample": "sample-vault/knowledge/K-74efa923-2104-452b-9c33-23c41a8ff264.md",
+      "knowledge_id": "K-74efa923-2104-452b-9c33-23c41a8ff264"
+    },
+    {
+      "type": "通用业务模型",
+      "template": "templates/model-knowledge.md",
+      "sample": "sample-vault/knowledge/K-2c7ab955-5689-4b4a-835b-79968732f93f.md",
+      "knowledge_id": "K-2c7ab955-5689-4b4a-835b-79968732f93f"
+    },
+    {
+      "type": "产品设计知识",
+      "template": "templates/design-knowledge.md",
+      "sample": "sample-vault/knowledge/K-bf3cf6a8-f211-4dc1-8fb0-3f4d7918b44c.md",
+      "knowledge_id": "K-bf3cf6a8-f211-4dc1-8fb0-3f4d7918b44c"
+    },
+    {
+      "type": "产品管理方法",
+      "template": "templates/management-knowledge.md",
+      "sample": "sample-vault/knowledge/K-7dcff17a-f5ba-4fa2-bbfd-a2b4f1478c11.md",
+      "knowledge_id": "K-7dcff17a-f5ba-4fa2-bbfd-a2b4f1478c11"
+    },
+    {
+      "type": "AI产研知识",
+      "template": "templates/ai-knowledge.md",
+      "sample": "sample-vault/knowledge/K-6ef0f55b-94b6-4064-a308-8dd112f65f0e.md",
+      "knowledge_id": "K-6ef0f55b-94b6-4064-a308-8dd112f65f0e"
+    },
+    {
+      "type": "案例与复盘",
+      "template": "templates/case-knowledge.md",
+      "sample": "sample-vault/knowledge/K-d4e945f8-6c40-458d-a0e1-73157d60cf96.md",
+      "knowledge_id": "K-d4e945f8-6c40-458d-a0e1-73157d60cf96"
+    }
+  ],
+  "registered_vault": false,
+  "native_bases_verified": false,
+  "antigravity_verified": false
+}

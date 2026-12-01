@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "formal_vault": {
+    "path": "",
+    "role": "唯一正式知识检索、写入和维护入口"
+  },
+  "allowed_read_scope": [
+    "00-知识工作台",
+    "01-知识收件箱",
+    "02-领域知识",
+    "03-通用业务模型",
+    "04-产品设计知识",
+    "05-产品管理方法",
+    "06-AI产研知识",
+    "07-案例与复盘",
+    "99-知识库资源"
+  ],
+  "allowed_write_scope": [
+    "01-知识收件箱",
+    "02-领域知识",
+    "03-通用业务模型",
+    "04-产品设计知识",
+    "05-产品管理方法",
+    "06-AI产研知识",
+    "07-案例与复盘"
+  ],
+  "template_folder": "99-知识库资源/模板",
+  "public_template_source": "standards/knowledge + templates/knowledge（本公共仓库）",
+  "sensitive_data": "sensitivity 仅作分类提示；未经授权不得沉淀企业或个人敏感知识。",
+  "sync": false
+}
