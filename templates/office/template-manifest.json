@@ -17,14 +17,14 @@
       "blank": {
         "path": "word/产品需求文档_空白模板_v0.2.docx",
         "relative_path": "word/产品需求文档_空白模板_v0.2.docx",
-        "sha256": "b2276865bb51aaa8ed634c2c1583277a99b0600cf48f7f10877b6113042f8e31",
-        "bytes": 40803
+        "sha256": "5a69581049da38c6e897a0f0c24e9bf9c8d6bd78e294d7ec326dc1e38678d435",
+        "bytes": 40824
       },
       "example": {
         "path": "examples/产品需求文档_示例_v0.2.docx",
         "relative_path": "examples/产品需求文档_示例_v0.2.docx",
-        "sha256": "ac443fd306dd121a26e58b802873bfbea3cacb0ef2c94e3e5aac74c60e67dcb5",
-        "bytes": 41546
+        "sha256": "49b4bfb05870d5ec8a1edba3fd9f71018f6d0872271a6f0e71a2a3e890dd2dc0",
+        "bytes": 41573
       },
       "verification": {
         "exists_and_reread": "pass",
@@ -33,7 +33,8 @@
         "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
         "file_render_visual": "pass: 6 pages each with LibreOffice and CJK fonts",
         "native_office": "not verified",
-        "formula_actual_calculation": "not applicable"
+        "formula_actual_calculation": "not applicable",
+        "table_width": "fixed OOXML table widths, columns and cells aligned; max 94% of printable text width"
       }
     },
     {
@@ -47,14 +48,14 @@
       "blank": {
         "path": "word/需求评审记录表_空白模板_v0.2.docx",
         "relative_path": "word/需求评审记录表_空白模板_v0.2.docx",
-        "sha256": "35dead81efdb50394c98b3518b41d284527d8a68317863ee018362b0fc44736b",
-        "bytes": 20637
+        "sha256": "dcb4e9f201dc88a2603efa1503231169e3807e5a709c600f7ff0a7034ef462ec",
+        "bytes": 20635
       },
       "example": {
         "path": "examples/需求评审记录表_示例_v0.2.docx",
         "relative_path": "examples/需求评审记录表_示例_v0.2.docx",
-        "sha256": "0487ee5bb6ae9454f4f70ad27c7d6c28d0ecca4aea89e4c519495d4f06ed1b9d",
-        "bytes": 20989
+        "sha256": "477a10e5792c66805e9cfef14bf1ecb288c80923d4ef53dac7de43bd616dca9d",
+        "bytes": 20986
       },
       "verification": {
         "exists_and_reread": "pass",
@@ -63,7 +64,8 @@
         "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
         "file_render_visual": "pass: 3 pages each with LibreOffice and CJK fonts",
         "native_office": "not verified",
-        "formula_actual_calculation": "not applicable"
+        "formula_actual_calculation": "not applicable",
+        "table_width": "fixed OOXML table widths, columns and cells aligned; max 94% of printable text width"
       }
     },
     {
@@ -137,14 +139,14 @@
       "blank": {
         "path": "word/产品建设方案_空白模板_v0.2.docx",
         "relative_path": "word/产品建设方案_空白模板_v0.2.docx",
-        "sha256": "4aa9710af2072e4d01db028a27adc848ff9a33771d19b95ce43551afa38e7b17",
-        "bytes": 41770
+        "sha256": "8272e6057bda74c6960bdaebc3d350d69aba65cdbec1be91336824a18fcc0f7f",
+        "bytes": 41762
       },
       "example": {
         "path": "examples/产品建设方案_示例_v0.2.docx",
         "relative_path": "examples/产品建设方案_示例_v0.2.docx",
-        "sha256": "8c69d09b13c82a680db53c2f02f8ba13e2b5f4d0d102211b213bf5fc67f4589b",
-        "bytes": 42515
+        "sha256": "6bf1a231f34b3c21f4243bc2440f3ddc32052c578c431717f176cc31562a34b8",
+        "bytes": 42510
       },
       "verification": {
         "exists_and_reread": "pass",
@@ -153,7 +155,8 @@
         "editable_objects": "pass: native text and tables",
         "file_render_visual": "pass: 8 pages each with LibreOffice and CJK fonts",
         "native_office": "not verified",
-        "formula_actual_calculation": "not applicable"
+        "formula_actual_calculation": "not applicable",
+        "table_width": "fixed OOXML table widths, columns and cells aligned; max 94% of printable text width"
       },
       "presentation": {
         "name": "产品建设方案汇报版",
