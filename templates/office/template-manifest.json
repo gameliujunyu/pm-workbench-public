@@ -37,31 +37,31 @@
       }
     },
     {
-      "name": "需求评审纪要",
-      "version": "v0.1",
-      "scenario": "记录讨论、决定、待决事项、行动项及真实人工结论",
+      "name": "需求评审记录表",
+      "version": "v0.2",
+      "scenario": "产品需求评审与修改复核，按评审对象、角色检查点、问答、结论、整改和签字记录",
       "specification": "word-review-minutes-template-spec.md",
       "specification_relative": "word-review-minutes-template-spec.md",
       "specification_source": "word-review-minutes-template-spec.md",
-      "specification_sha256": "a3707651dc304d3172e2266b98f5c6c76775f9220fb44911289cbdc60c4a2d1b",
+      "specification_sha256": "063dd3ce0e55cd5bfb6494584b5a034c43d7fa5b08bba743d2d8e18a50df0e80",
       "blank": {
-        "path": "word/需求评审纪要_空白模板_v0.1.docx",
-        "relative_path": "word/需求评审纪要_空白模板_v0.1.docx",
-        "sha256": "1272805314845cedd56aba7578041afc93c85aaffdb677dadf08b616459fdf78",
-        "bytes": 39429
+        "path": "word/需求评审记录表_空白模板_v0.2.docx",
+        "relative_path": "word/需求评审记录表_空白模板_v0.2.docx",
+        "sha256": "35dead81efdb50394c98b3518b41d284527d8a68317863ee018362b0fc44736b",
+        "bytes": 20637
       },
       "example": {
-        "path": "examples/需求评审纪要_示例_v0.1.docx",
-        "relative_path": "examples/需求评审纪要_示例_v0.1.docx",
-        "sha256": "e9ac5836234d7fbb7b715c098b182caf5213d0b70c5c0873f5a6d8eadd50c9dc",
-        "bytes": 39867
+        "path": "examples/需求评审记录表_示例_v0.2.docx",
+        "relative_path": "examples/需求评审记录表_示例_v0.2.docx",
+        "sha256": "0487ee5bb6ae9454f4f70ad27c7d6c28d0ecca4aea89e4c519495d4f06ed1b9d",
+        "bytes": 20989
       },
       "verification": {
         "exists_and_reread": "pass",
         "package_crc_xml_relationships": "pass",
         "blank_example_structure": "pass",
         "editable_objects": "pass: text/table/shapes as applicable, no full-page images",
-        "file_render_visual": "pass",
+        "file_render_visual": "pass: 3 pages each with LibreOffice and CJK fonts",
         "native_office": "not verified",
         "formula_actual_calculation": "not applicable"
       }
